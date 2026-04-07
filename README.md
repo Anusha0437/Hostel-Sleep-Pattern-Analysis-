@@ -11,3 +11,7 @@ A simple web app to analyze student sleep patterns using Python.
 ## Run the project
 pip install -r requirements.txt
 streamlit run app.py
+
+## 🌐 Live App
+
+Click here to open the app: [https://cohcvvmu8rcvfnorzvm2ya.streamlit.app/]
