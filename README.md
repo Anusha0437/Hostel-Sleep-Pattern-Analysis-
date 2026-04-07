@@ -1,2 +1,13 @@
-# Hostel-Sleep-Pattern-Analysis-
-Analysis of sleep patterns and screen time impact on hostel students' academic performance.
+# 😴 Student Sleep Analyzer
+
+A simple web app to analyze student sleep patterns using Python.
+
+## Features
+- Sleep hour calculation
+- Sleep quality detection
+- Recommendations
+- Weekly graph
+
+## Run the project
+pip install -r requirements.txt
+streamlit run app.py
